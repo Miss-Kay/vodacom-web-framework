@@ -69,6 +69,28 @@ export interface SiteProfile {
   volatileQueryParams: string[];
 
   /**
+   * Links whose PRESENCE is merchandising rather than structure.
+   *
+   * volatileQueryParams above fixes links that change identity between runs.
+   * This fixes the other half: links that legitimately come and go. The shop
+   * home is mostly a campaign surface — promo tiles, "Save up to R2,700"
+   * banners, hero cards pointing at whichever deal is running this week — and
+   * the baseline cannot tell "the campaign ended" from "a journey was lost".
+   *
+   * It called every rotation a lost journey, so the suite went red on 28
+   * September, 1 October and 4 October with 11 missing links that were all
+   * expired promotions and retired deal SKUs. Nothing was broken. A check
+   * that cries wolf on every campaign change is a check nobody reads, and
+   * the real regression it exists to catch would have scrolled past with it.
+   *
+   * A link matching one of these is reported when it disappears, never
+   * failed. Everything else — the nav, the footer, the category pages, the
+   * account and login paths, the deal builder — is structure, and its
+   * disappearance still fails the run.
+   */
+  volatileLinkPatterns: RegExp[];
+
+  /**
    * Signatures of the site's bot-protection / "access restricted"
    * interstitial — the URL it redirects to, and text unique to the page.
    * When a request is served this page, the test skips rather than
@@ -121,6 +143,28 @@ export const vodacomSA: SiteProfile = {
   checkoutUrlPattern: /\/shop\/checkout(\?|$|\/)/i,
 
   volatileQueryParams: ['vod-web-redirect', 'icmp', 'linkpos', 'cid', 'cmp'],
+
+  volatileLinkPatterns: [
+    // A product or deal DETAIL page: one path segment under /shop/ that is
+    // not one of the shop's own sections. That one rule covers all three
+    // shapes the catalogue uses — numeric catalogue IDs (/shop/100021503),
+    // deal codes (/shop/DV6ID09175) and readable slugs
+    // (/shop/honor-x6d-4-256gb-5g) — and campaign landing pages like
+    // /shop/device-fest, which end with their campaign.
+    //
+    // The negative lookahead is what keeps the check meaningful: section
+    // listings (/shop/all-products/audio, /shop/all-deals/double-deals),
+    // the deal builder, upgrade and checkout all stay structural, so a nav
+    // entry disappearing still fails the run.
+    //
+    // Matching on `price_type=` instead would have been wrong: category
+    // listings carry it too (/shop/all-products/audio?price_type=once-off),
+    // so it would have silently unguarded the whole category nav.
+    /\/shop\/(?!(?:all-products|all-deals|deal-builder|upgrade|homeinternet|online-exclusives|checkout|customer|hyva)(?:\/|\?|$))[a-z0-9][a-z0-9-]*(?:\?|$)/i,
+    // A listing filtered to one campaign. The listing itself is structure and
+    // is covered separately; the campaign filter on it is not.
+    /[?&]promotion_tag=/i,
+  ],
 
   botBlockUrlPattern: undefined,
   botBlockPattern: /access denied|request blocked|unusual traffic|are you a robot/i,
