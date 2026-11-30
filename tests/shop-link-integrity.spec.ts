@@ -9,6 +9,7 @@ import {
 import {
   baselineExists,
   diffAgainstBaseline,
+  volatileLinkMatcher,
   formatDiff,
   isUpdateRun,
   loadBaseline,
@@ -139,7 +140,11 @@ test.describe(`${site.name} — shop link integrity`, () => {
       }
 
       const baseline = loadBaseline(BASELINE_PATH);
-      const diff = diffAgainstBaseline(baseline, links);
+      const diff = diffAgainstBaseline(
+        baseline,
+        links,
+        volatileLinkMatcher(site.volatileLinkPatterns),
+      );
 
       await test.info().attach('link-baseline-diff.md', {
         body: formatDiff(baseline, diff, links.length),
@@ -149,14 +154,26 @@ test.describe(`${site.name} — shop link integrity`, () => {
       for (const link of diff.missing) {
         console.info(`[BASELINE] MISSING "${link.text || '(no text)'}" → ${link.key}`);
       }
+      // Echoed, never failed: these are promotions ending and SKUs retiring.
+      // Kept in the log so a rotation is visible and the day a REAL journey
+      // disappears it is not lost in a list of expired campaigns.
+      for (const link of diff.missingVolatile) {
+        console.info(`[BASELINE] ROTATED "${link.text || '(no text)'}" → ${link.key}`);
+      }
+      console.info(
+        `[BASELINE] ${baseline.linkCount} at baseline, ${links.length} now `
+          + `(missing=${diff.missing.length} rotated=${diff.missingVolatile.length} `
+          + `added=${diff.added.length})`,
+      );
       for (const link of diff.added) {
         console.info(`[BASELINE] NEW     "${link.text || '(no text)'}" → ${link.key}`);
       }
 
       expect(
         diff.missing,
-        `${diff.missing.length} link(s) present at baseline are gone from the page — `
-          + 'those journeys can no longer be reached from the shop home.',
+        `${diff.missing.length} structural link(s) present at baseline are gone from `
+          + 'the page — those journeys can no longer be reached from the shop home: '
+          + diff.missing.map(l => `"${l.text || '(no text)'}" → ${l.key}`).join(', '),
       ).toHaveLength(0);
     });
   });
