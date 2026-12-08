@@ -1,4 +1,4 @@
-import { Page, expect, test } from '@playwright/test';
+import { Locator, Page, expect, test } from '@playwright/test';
 import { BasePage } from './BasePage';
 import { healing, firstVisible } from '../utils/selfHealing';
 import { site } from '../fixtures/siteProfile';
@@ -53,19 +53,6 @@ export class DealBuilderPage extends BasePage {
 
   // --------------------------------------------------------------- device
 
-  /** A device card on the device step, addressed by its title. */
-  private deviceCard(name: string) {
-    const title = new RegExp(escapeRegExp(name), 'i');
-    return healing(this.page, `"${name}" device card`, [
-      { name: 'product-card', build: p => p.locator('.product-card').filter({ hasText: title }) },
-      {
-        name: 'clickable card',
-        build: p => p.locator('[class*="cursor-pointer"]').filter({ hasText: title }),
-      },
-      { name: 'slide', build: p => p.locator('.embla__slide').filter({ hasText: title }) },
-    ]);
-  }
-
   /**
    * Select a device and prove the choice reached the URL.
    *
@@ -75,12 +62,60 @@ export class DealBuilderPage extends BasePage {
    * device= parameter gives it away.
    */
   async selectDevice(name: string, expectedSku: string): Promise<void> {
-    const card = await this.deviceCard(name).resolve();
+    const card = await this.findDevice(name);
     await card.scrollIntoViewIfNeeded();
     await card.click();
     await this.expectUrlContains(new RegExp(`[?&]device=${escapeRegExp(expectedSku)}\\b`, 'i'));
     console.info(`[FUNNEL] device selected: ${name} (sku ${expectedSku})`);
     await this.checkpointReached('04-device-selected');
+  }
+
+  /**
+   * The device, wherever the step is offering it today.
+   *
+   * The device step opens on a "Popular with other customers" rail, and that
+   * rail is merchandising: it rotates. On 28 November 2026 the iPhone 15 and
+   * iPhone 16e both dropped off it while staying on sale (the iPhone 15 from
+   * R579 PM), and every journey failed with "Element needs re-mapping" against
+   * locators that were still correct. The page had not broken; the test had
+   * hard-wired itself to a shelf.
+   *
+   * So the rail is tried first, because that is the path most customers take,
+   * and the step's own search is the fallback, because that is how a customer
+   * reaches a handset the rail is not showing. Only "not on the rail AND not
+   * found by search" means the device is genuinely gone.
+   *
+   * The search must be TYPED, not filled. It listens for keystrokes; `fill()`
+   * sets the value in one shot and the results panel never opens.
+   */
+  private async findDevice(name: string): Promise<Locator> {
+    const onRail = await firstVisible(
+      this.page,
+      this.page.locator('.product-card').filter({ hasText: new RegExp(escapeRegExp(name), 'i') }),
+      3000,
+    );
+    if (onRail) return onRail;
+
+    console.info(`[FUNNEL] "${name}" is not on the popular rail — searching for it`);
+    const search = this.page.getByPlaceholder(/search for a device/i).first();
+    await search.click();
+    await search.pressSequentially(searchTermFor(name), { delay: 60 });
+
+    return this.deviceSearchResult(name).resolve(10_000);
+  }
+
+  /** A row in the device search's results panel, addressed by its title. */
+  private deviceSearchResult(name: string) {
+    // The result row bolds the matched words in their own <span>, so the
+    // title is only whole in the row's textContent — which hasText reads.
+    const title = new RegExp(escapeRegExp(name), 'i');
+    return healing(this.page, `"${name}" search result`, [
+      { name: 'search result row', build: p => p.locator('.result').filter({ hasText: title }) },
+      {
+        name: 'clickable row',
+        build: p => p.locator('[class*="cursor-pointer"]').filter({ hasText: title }),
+      },
+    ]);
   }
 
   /** How many devices the step offers before "Browse all devices". */
@@ -377,6 +412,19 @@ export class DealBuilderPage extends BasePage {
 
     return site.checkoutUrlPattern.test(this.page.url());
   }
+}
+
+/**
+ * What a customer would type to find a device: the name without its brand
+ * and storage — "Apple iPhone 15 128GB 5G" → "iPhone 15". The full title
+ * is still what the result is matched on, so a looser query cannot select
+ * the wrong variant.
+ */
+function searchTermFor(name: string): string {
+  return name
+    .replace(/^(apple|samsung|honor|huawei|oppo|xiaomi|nokia|motorola)\s+/i, '')
+    .replace(/\s+\d+(?:\/\d+)?\s*(?:GB|TB)\b.*$/i, '')
+    .trim();
 }
 
 function escapeRegExp(value: string): string {

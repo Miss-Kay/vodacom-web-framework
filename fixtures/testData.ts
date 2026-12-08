@@ -140,6 +140,10 @@ export const contentScanPages: ScannedPage[] = [
  *     redirect: the uppercase SKU 301s to lowercase /shop/dv6h12dabe and
  *     that 404s too, which points at case handling in the URL rewrite
  *     rather than at a merchandiser typo.
+ *
+ * Found 2026-11-28 on /shop/ (internal, HTTP 404):
+ *   - DV6K15DAIC — the home hero banner's "Buy now", a second PS5 Digital
+ *     SKU failing exactly like DV6H12DABE. See the entry below.
  */
 export const knownBrokenLinks: { url: RegExp; found: string; note: string }[] = [
   {
@@ -151,5 +155,15 @@ export const knownBrokenLinks: { url: RegExp; found: string; note: string }[] = 
     url: /\/shop\/DV6H12DABE/i,
     found: '2026-09-06',
     note: 'PlayStation 5 Digital top-deal card; uppercase SKU redirects to lowercase, which also 404s',
+  },
+  {
+    url: /\/shop\/DV6K15DAIC/i,
+    found: '2026-11-28',
+    note:
+      'Home hero banner 2 "Buy now" (icmp=cbu_home_herobanner_2_ps5digital_20/11/2026). '
+      + 'PlayStation 5 Digital again, and the SAME shape as DV6H12DABE: the uppercase '
+      + 'SKU 301s to lowercase /shop/dv6k15daic, which 404s. Confirmed with a plain '
+      + 'browser-shaped curl, so it is the page that is gone, not the checker refused. '
+      + 'Two PS5 Digital SKUs failing identically makes the case-handling theory stronger.',
   },
 ];

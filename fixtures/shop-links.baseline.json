@@ -1,14 +1,14 @@
 {
   "page": "https://www.vodacom.co.za/shop/",
-  "capturedAt": "2026-09-09",
-  "linkCount": 158,
+  "capturedAt": "2026-11-28",
+  "linkCount": 171,
   "links": [
     {
       "key": "https://careers.vodafone.com/",
       "text": "Careers"
     },
     {
-      "key": "https://help.vodacom.co.za/tobi/home/sales",
+      "key": "https://help.vodacom.co.za/tobi/home/web/",
       "text": "Chat to us online"
     },
     {
@@ -116,32 +116,24 @@
       "text": "Personal"
     },
     {
-      "key": "https://www.vodacom.co.za/shop/100021503?price_type=once-off",
-      "text": "Save up to R100"
-    },
-    {
-      "key": "https://www.vodacom.co.za/shop/100023765?price_type=once-off",
-      "text": "Save up to R2,700"
-    },
-    {
-      "key": "https://www.vodacom.co.za/shop/13-macbook-neo-a18-pro-8-256gb-ssd?price_type=once-off",
-      "text": "Apple MacBook Neo 13-inch 8/256GB SSD (A18 Pro Chip)"
+      "key": "https://www.vodacom.co.za/shop/100021444?price_type=once-off",
+      "text": "Save up to R3,550"
     },
     {
       "key": "https://www.vodacom.co.za/shop/all-deals",
       "text": "Browse all deals"
     },
     {
-      "key": "https://www.vodacom.co.za/shop/all-deals?monthly_recurring=99-299&price_type=monthly",
-      "text": "Deals under R299 PM"
+      "key": "https://www.vodacom.co.za/shop/all-deals?plan_type=16493%2C16490",
+      "text": "Shop contract plans"
     },
     {
-      "key": "https://www.vodacom.co.za/shop/all-deals?promotion_tag=22400%2C22595",
-      "text": "New Galaxy Z8 Series"
+      "key": "https://www.vodacom.co.za/shop/all-deals?promotion_tag=22714",
+      "text": "Let's Do Summer New"
     },
     {
-      "key": "https://www.vodacom.co.za/shop/all-deals?promotion_tag=22406",
-      "text": "Shop now"
+      "key": "https://www.vodacom.co.za/shop/all-deals?promotion_tag=26594",
+      "text": "Buy now"
     },
     {
       "key": "https://www.vodacom.co.za/shop/all-deals/double-deals",
@@ -156,20 +148,16 @@
       "text": "SIM-only deals"
     },
     {
+      "key": "https://www.vodacom.co.za/shop/all-deals/sim-only-deals/month-to-month-deals",
+      "text": "Sim-Only"
+    },
+    {
       "key": "https://www.vodacom.co.za/shop/all-deals/smartphone-deals",
       "text": "Smartphone deals"
     },
     {
-      "key": "https://www.vodacom.co.za/shop/all-deals/smartphone-deals?promotion_tag=22400%2C22595",
-      "text": "Shop now"
-    },
-    {
-      "key": "https://www.vodacom.co.za/shop/all-deals/smartphone-deals?promotion_tag=23947",
-      "text": "Shop now"
-    },
-    {
-      "key": "https://www.vodacom.co.za/shop/all-deals/smartphone-deals?promotion_tag=23956",
-      "text": "Buy now"
+      "key": "https://www.vodacom.co.za/shop/all-deals/smartphone-deals?promotion_tag=23388%2C25222%2C23944",
+      "text": "iPhone 18 Pro & Duo"
     },
     {
       "key": "https://www.vodacom.co.za/shop/all-deals/smartphone-deals/pre-owned-deals",
@@ -182,10 +170,6 @@
     {
       "key": "https://www.vodacom.co.za/shop/all-products",
       "text": "Products"
-    },
-    {
-      "key": "https://www.vodacom.co.za/shop/all-products?manufacturer=16775&price_type=once-off",
-      "text": "Apple"
     },
     {
       "key": "https://www.vodacom.co.za/shop/all-products?price_type=once-off",
@@ -201,7 +185,7 @@
     },
     {
       "key": "https://www.vodacom.co.za/shop/all-products?price_type=once-off&manufacturer=17075",
-      "text": "Samsung"
+      "text": ""
     },
     {
       "key": "https://www.vodacom.co.za/shop/all-products?price_type=once-off&manufacturer=17240",
@@ -209,11 +193,15 @@
     },
     {
       "key": "https://www.vodacom.co.za/shop/all-products?price_type=once-off&manufacturer=17750",
-      "text": "HONOR"
+      "text": ""
     },
     {
       "key": "https://www.vodacom.co.za/shop/all-products?price_type=once-off&manufacturer=18638",
       "text": "OPPO"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/all-products?price_type=once-off&promotion_tag=23518",
+      "text": "Up to 75% off tech While stocks last"
     },
     {
       "key": "https://www.vodacom.co.za/shop/all-products/audio",
@@ -222,10 +210,6 @@
     {
       "key": "https://www.vodacom.co.za/shop/all-products/audio?price_type=once-off",
       "text": "Audio"
-    },
-    {
-      "key": "https://www.vodacom.co.za/shop/all-products/gaming",
-      "text": "Gaming"
     },
     {
       "key": "https://www.vodacom.co.za/shop/all-products/gaming-smart-home?price_type=once-off",
@@ -244,20 +228,20 @@
       "text": "Routers"
     },
     {
-      "key": "https://www.vodacom.co.za/shop/all-products/smart-home?price_type=once-off",
-      "text": "Smart devices"
-    },
-    {
       "key": "https://www.vodacom.co.za/shop/all-products/smartphones",
       "text": "Smartphones"
     },
     {
       "key": "https://www.vodacom.co.za/shop/all-products/smartphones?price_type=once-off",
-      "text": "Browse all products"
+      "text": "Buy a device"
     },
     {
       "key": "https://www.vodacom.co.za/shop/all-products/tablets-laptops",
       "text": "Tablets & laptops"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/all-products/tablets-laptops?price_type=once-off",
+      "text": "Buy electronics"
     },
     {
       "key": "https://www.vodacom.co.za/shop/all-products/tablets-laptops/laptops",
@@ -276,8 +260,16 @@
       "text": "Wearable tech"
     },
     {
-      "key": "https://www.vodacom.co.za/shop/apple-iphone-17-sage?price_type=once-off",
-      "text": "Save up to R700"
+      "key": "https://www.vodacom.co.za/shop/black-friday",
+      "text": "Black Friday Month New"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/call-me-back",
+      "text": "Request a call back"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/call-me-back/",
+      "text": "Request a call back"
     },
     {
       "key": "https://www.vodacom.co.za/shop/checkout/cart/index/",
@@ -296,104 +288,144 @@
       "text": "Build Your Own Contract New"
     },
     {
-      "key": "https://www.vodacom.co.za/shop/device-fest",
-      "text": "September Device Fest"
-    },
-    {
-      "key": "https://www.vodacom.co.za/shop/DV6G09DAAA",
+      "key": "https://www.vodacom.co.za/shop/DV6K15DAED",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/DV6I07DAAH",
+      "key": "https://www.vodacom.co.za/shop/DV6K15DAEO",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/DV6I10DAAC",
+      "key": "https://www.vodacom.co.za/shop/DV6K15DAHB",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/DV6I10DABG",
+      "key": "https://www.vodacom.co.za/shop/DV6K15DAIC",
+      "text": "Buy now"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/DV6K23DAAH",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/DV6I10DADT",
+      "key": "https://www.vodacom.co.za/shop/DV6K23DACX",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/DV6I10DADU",
+      "key": "https://www.vodacom.co.za/shop/DV6K99DAAH",
+      "text": "Buy now"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/dv6k99dabb",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/DV6I10DADV",
+      "key": "https://www.vodacom.co.za/shop/dv6k99dabe",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/DV6I10DAEM",
+      "key": "https://www.vodacom.co.za/shop/DV6KB00346",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/DV6I12DAFW",
+      "key": "https://www.vodacom.co.za/shop/DV6KB00380",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/DV6ID04446",
+      "key": "https://www.vodacom.co.za/shop/DV6KC10479",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/DV6ID05584",
+      "key": "https://www.vodacom.co.za/shop/DV6KC10905",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/DV6ID09148",
+      "key": "https://www.vodacom.co.za/shop/DV6KC17280",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/DV6ID09159",
+      "key": "https://www.vodacom.co.za/shop/DV6KC17330",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/DV6ID09174",
+      "key": "https://www.vodacom.co.za/shop/DV6KC17367",
+      "text": "Buy now"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/DV6KC17465",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/DV6ID09175",
+      "key": "https://www.vodacom.co.za/shop/DV6KC17789",
       "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/homeinternet",
-      "text": "5G Home Internet deals"
+      "key": "https://www.vodacom.co.za/shop/DV6KC17879",
+      "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/honor-600-12-256gb-5g?price_type=once-off",
-      "text": "Save up to R1,400"
+      "key": "https://www.vodacom.co.za/shop/DV6KD07729",
+      "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/honor-x6d-4-256gb-5g?price_type=once-off",
-      "text": "HONOR X6d 4/256GB 5G"
+      "key": "https://www.vodacom.co.za/shop/DV6KD07768",
+      "text": ""
     },
     {
-      "key": "https://www.vodacom.co.za/shop/motorola-g37-128gb-5g?price_type=once-off",
-      "text": "Motorola G37 128GB 5G"
+      "key": "https://www.vodacom.co.za/shop/DV6KD07804",
+      "text": ""
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/galaxy-buds3-pro?price_type=once-off",
+      "text": "Save up to R2,200"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/honor-200-512gb?price_type=once-off",
+      "text": "Save up to R7,250"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/honor-x5d-plus-s-4-128gb-4g?price_type=once-off",
+      "text": "Save up to R300"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/huawei-band-11-pro-gps?price_type=once-off",
+      "text": "Save up to R1,120"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/huawei-nova-13-pro-512gb-4g-free-arc-buds?price_type=once-off",
+      "text": "Save up to R9,620"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/mobile-internet/mobile/top-brands/apple",
+      "text": "Apple"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/mobile-internet/mobile/top-brands/honor",
+      "text": "HONOR"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/mobile-internet/mobile/top-brands/samsung",
+      "text": "Samsung"
     },
     {
       "key": "https://www.vodacom.co.za/shop/online-exclusives",
       "text": "Online Exclusive Deals"
     },
     {
+      "key": "https://www.vodacom.co.za/shop/redmi-note-14-5g?price_type=once-off",
+      "text": "Save up to R2,730"
+    },
+    {
       "key": "https://www.vodacom.co.za/shop/samsung-galaxy-a27-b?price_type=once-off",
-      "text": "Save up to R1,200"
+      "text": "Save up to R1,000"
     },
     {
       "key": "https://www.vodacom.co.za/shop/samsung-galaxy-a37-6-256gb-5g?price_type=once-off",
-      "text": "Save up to R500"
-    },
-    {
-      "key": "https://www.vodacom.co.za/shop/samsung-galaxy-a57-8-256gb-5g?price_type=once-off",
-      "text": "Save up to R400"
-    },
-    {
-      "key": "https://www.vodacom.co.za/shop/samsung-galaxy-s25fe-blue-8-256gb-5g?price_type=once-off",
       "text": "Save up to R1,500"
+    },
+    {
+      "key": "https://www.vodacom.co.za/shop/samsung-galaxy-flip-7-256gb?price_type=once-off",
+      "text": "Save up to R14,370"
     },
     {
       "key": "https://www.vodacom.co.za/shop/simonly",
@@ -404,8 +436,8 @@
       "text": "Upgrade"
     },
     {
-      "key": "https://www.vodacom.co.za/vodacom/fibre/sales/fibre-deals?campaignName=fibre+tv+laptop",
-      "text": ""
+      "key": "https://www.vodacom.co.za/shop/vivo-y05-4-128gb-4g?price_type=once-off",
+      "text": "Save up to R200"
     },
     {
       "key": "https://www.vodacom.co.za/vodacom/fibre/sales/leads",
@@ -420,10 +452,6 @@
       "text": "help Help & support"
     },
     {
-      "key": "https://www.vodacom.co.za/vodacom/help/managing-your-data",
-      "text": "Managing your data"
-    },
-    {
       "key": "https://www.vodacom.co.za/vodacom/help/security-fraud-and-lost-phone",
       "text": "Lost or stolen devices"
     },
@@ -436,12 +464,8 @@
       "text": "Privacy & Access to Information"
     },
     {
-      "key": "https://www.vodacom.co.za/vodacom/rewards/onyx-welcome",
-      "text": "Onyx Rewards"
-    },
-    {
       "key": "https://www.vodacom.co.za/vodacom/services/appleservices",
-      "text": "Apple TV"
+      "text": "Apple Arcade"
     },
     {
       "key": "https://www.vodacom.co.za/vodacom/services/convenience-and-security/account-services/secure-net-parental-control",
@@ -480,6 +504,10 @@
       "text": "Device Insurance"
     },
     {
+      "key": "https://www.vodacom.co.za/vodacom/services/insurance/free-funeral-cover",
+      "text": "FREE Funeral Cover"
+    },
+    {
       "key": "https://www.vodacom.co.za/vodacom/services/insurance/funeral-cover",
       "text": "Funeral Cover"
     },
@@ -496,16 +524,40 @@
       "text": "Life Insurance"
     },
     {
+      "key": "https://www.vodacom.co.za/vodacom/shopping/appleservices",
+      "text": "Apple TV"
+    },
+    {
+      "key": "https://www.vodacom.co.za/vodacom/shopping/data/prepaid-data",
+      "text": "Prepaid data & voice bundles"
+    },
+    {
       "key": "https://www.vodacom.co.za/vodacom/shopping/home-internet/hub",
       "text": "Home Internet setup guide"
     },
     {
+      "key": "https://www.vodacom.co.za/vodacom/shopping/plans/prepaid-plans",
+      "text": "Prepaid plans"
+    },
+    {
+      "key": "https://www.vodacom.co.za/vodacom/shopping/plans/red",
+      "text": "RED Core Unlimited"
+    },
+    {
+      "key": "https://www.vodacom.co.za/vodacom/shopping/plans/red-flexi",
+      "text": "RED Flexi"
+    },
+    {
       "key": "https://www.vodacom.co.za/vodacom/shopping/plans/red-plans",
-      "text": ""
+      "text": "What are RED plans?"
     },
     {
       "key": "https://www.vodacom.co.za/vodacom/shopping/plans/red-rewards",
-      "text": "Red Rewards"
+      "text": "RED Rewards"
+    },
+    {
+      "key": "https://www.vodacom.co.za/vodacom/shopping/plans/red-vip",
+      "text": "RED VIP"
     },
     {
       "key": "https://www.vodacom.co.za/vodacom/shopping/powerflex",
@@ -522,6 +574,10 @@
     {
       "key": "https://www.vodacom.co.za/vodacom/shopping/store-locator",
       "text": "location Find a store"
+    },
+    {
+      "key": "https://www.vodacom.co.za/vodacom/shopping/summer",
+      "text": "Summer"
     },
     {
       "key": "https://www.vodacom.co.za/vodacom/shopping/v/add-to-bill-music",
@@ -554,10 +610,6 @@
     {
       "key": "https://www.vodacom.co.za/vodacom/shopping/v/specific-needs",
       "text": "Specific Needs"
-    },
-    {
-      "key": "https://www.vodacom.co.za/vodacom/shopping/v/vodabucks",
-      "text": "VodaBucks"
     },
     {
       "key": "https://www.vodacom.co.za/vodacom/shopping/v/vodacom-live",
